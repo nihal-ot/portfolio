@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Muhammed Nihal OT | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI", Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(120deg,#fff7cc,#ffffff);
+}
+
+/* CONTAINER */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,#facc15,#fde047);
+  border-radius:18px;
+  padding:50px 30px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  box-shadow:0 25px 50px rgba(0,0,0,.15);
+  animation:fadeDown 1s ease;
+}
+
+.header-text h1{
+  font-size:2.6rem;
+  color:#92400e;
+}
+
+.header-text p{
+  font-size:1.2rem;
+  margin-top:10px;
+  color:#78350f;
+}
+
+.profile-img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid white;
+  box-shadow:0 15px 30px rgba(0,0,0,.25);
+  animation:float 3s ease-in-out infinite;
+}
+
+/* SECTIONS */
+.section-box{
+  background:white;
+  margin-top:40px;
+  padding:40px 30px;
+  border-radius:18px;
+  box-shadow:0 15px 30px rgba(0,0,0,.12);
+  animation:fadeUp 1s ease;
+}
+
+.section-box h2{
+  text-align:center;
+  color:#ca8a04;
+  margin-bottom:25px;
+}
+
+/* ABOUT */
+.about{
+  max-width:800px;
+  margin:auto;
+  text-align:center;
+  color:#444;
+  line-height:1.7;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:linear-gradient(135deg,#fffbea,#fef3c7);
+  padding:25px;
+  border-radius:16px;
+  text-align:center;
+  border-left:6px solid #facc15;
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 20px 40px rgba(250,204,21,.4);
+}
+
+.card h3{
+  color:#92400e;
+  margin-bottom:10px;
+}
+
+/* SIGNATURE */
+.signature-box{
+  text-align:center;
+}
+
+canvas{
+  border:2px solid #facc15;
+  border-radius:14px;
+  background:#fffbea;
+}
+
+.btn{
+  margin:15px 8px;
+  padding:12px 28px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#facc15,#fde047);
+  color:#78350f;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 10px 25px rgba(250,204,21,.6);
+}
+
+/* CONTACT */
+.contact-links{
+  text-align:center;
+}
+
+.contact-links a{
+  display:inline-block;
+  margin:10px;
+  padding:14px 32px;
+  background:linear-gradient(135deg,#facc15,#fde047);
+  color:#78350f;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.3s;
+}
+
+.contact-links a:hover{
+  transform:translateY(-6px);
+  box-shadow:0 15px 30px rgba(250,204,21,.5);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  color:#78350f;
+  margin-top:40px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  header{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <div class="header-text">
+    <h1>Muhammed Nihal OT</h1>
+    <p>Python Intern | AI & Machine Learning Beginner</p>
+  </div>
+
+  <!-- PROFILE IMAGE -->
+  <img src="profile1.jpg" alt="Profile Image" class="profile-img">
+</header>
+
+<div class="section-box">
+  <h2>About Me</h2>
+  <p class="about">
+    I am a beginner Python developer currently doing an internship and learning
+    Artificial Intelligence and Machine Learning. I enjoy building projects,
+    improving my skills, and exploring modern technologies.
+  </p>
+</div>
+
+<div class="section-box">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">Python Basics</div>
+    <div class="card">NumPy</div>
+    <div class="card">Pandas</div>
+    <div class="card">Machine Learning</div>
+    <div class="card">Git & GitHub</div>
+    <div class="card">HTML & CSS</div>
+  </div>
+</div>
+
+<div class="section-box">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Python Calculator</h3><p>Basic arithmetic operations</p></div>
+    <div class="card"><h3>Number Guessing Game</h3><p>Logic-based Python game</p></div>
+    <div class="card"><h3>Student Management System</h3><p>Manages student records</p></div>
+  </div>
+</div>
+
+<div class="section-box signature-box">
+  <h2>My Signature</h2>
+  <canvas id="signatureCanvas" width="360" height="150"></canvas><br>
+  <button class="btn" onclick="clearSignature()">Clear</button>
+  <button class="btn" onclick="saveSignature()">Save</button>
+</div>
+
+<div class="section-box">
+  <h2>Contact</h2>
+  <div class="contact-links">
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/" target="_blank">LinkedIn</a>
+    <a href="mailto:nihal44@gmail.com">Email</a>
+  </div>
+</div>
+
+<footer>© nihal44@gmail.com ❤️</footer>
+</div>
+
+<script>
+const canvas=document.getElementById("signatureCanvas");
+const ctx=canvas.getContext("2d");
+let drawing=false;
+
+ctx.lineWidth=3;
+ctx.lineCap="round";
+ctx.strokeStyle="#92400e";
+
+function pos(e){
+  const r=canvas.getBoundingClientRect();
+  return{
+    x:(e.touches?e.touches[0].clientX:e.clientX)-r.left,
+    y:(e.touches?e.touches[0].clientY:e.clientY)-r.top
+  }
+}
+
+canvas.onmousedown=e=>{drawing=true;const p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y);}
+canvas.onmousemove=e=>{if(!drawing)return;const p=pos(e);ctx.lineTo(p.x,p.y);ctx.stroke();}
+canvas.onmouseup=()=>drawing=false;
+
+canvas.ontouchstart=e=>{drawing=true;const p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y);}
+canvas.ontouchmove=e=>{if(!drawing)return;e.preventDefault();const p=pos(e);ctx.lineTo(p.x,p.y);ctx.stroke();}
+canvas.ontouchend=()=>drawing=false;
+
+function clearSignature(){ctx.clearRect(0,0,canvas.width,canvas.height);}
+function saveSignature(){
+  const a=document.createElement("a");
+  a.href=canvas.toDataURL();
+  a.download="signature.png";
+  a.click();
+}
+</script>
+</body>
+</html>
